@@ -16,7 +16,7 @@ export default function ProductsPage() {
   useEffect(() => {
     const fetchItems = async () => {
       try {
-        const res = await fetch('http://localhost:3000/items/');
+        const res = await fetch('https://cs-sbd-10-production.up.railway.app/items');
         const data = await res.json();
         if (!res.ok) throw new Error(data.message);
         setItems(data.payload);
